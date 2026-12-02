@@ -1,6 +1,6 @@
 # Ex. No. 6.1  - SIMULATION OF PRE PROCESSING IN ADDITIVE MANUFACTURING
 
-## DATE: 05-05-2025
+## DATE: 02/11/2026
 ## AIM:
 ### To simulate the Pre Processing for 3D printing.
 
